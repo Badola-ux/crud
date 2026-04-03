@@ -1,0 +1,60 @@
+{{>header}}
+
+{{>navbar}}
+
+<div class = "container my-3">
+            <h5 class = "bg-secondary text-center text-light p-2">Create Employee Record</h5>
+            <form action="/store" method="post">
+                <div class="row">
+                    <div class="col-md-12 mb-3">
+                        <label>Name*</label>
+                        <input type = "text" name = "name" value="{{data.name}}" placeholder="Full Name" class = "form-control {{#if errorMessage.name}}border-danger{{else}}border-secondary{{/if}}">
+                        {{#if errorMessage.name}}
+                        <p class ="text-danger">{{errorMessage.name}}</p>
+                        {{/if}}
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label>Email Address*</label>
+                        <input type = "email" name = "email" value="{{data.email}}" placeholder="Email Address" class = "form-control {{#if errorMessage.email}}border-danger{{else}}border-secondary{{/if}}">
+                        {{#if errorMessage.email}}
+                        <p class ="text-danger">{{errorMessage.email}}</p>
+                        {{/if}}
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label>Phone Number*</label>
+                        <input type = "text" name = "phone" value="{{data.phone}}" placeholder="Phone Number" class = "form-control {{#if errorMessage.phone}}border-danger{{else}}border-secondary{{/if}}">
+                        {{#if errorMessage.phone}}
+                        <p class ="text-danger">{{errorMessage.phone}}</p>
+                        {{/if}}
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label>Designation*</label>
+                        <input type = "text" name = "designation" value="{{data.designation}}" placeholder="Designation" class = "form-control {{#if errorMessage.designation}}border-danger{{else}}border-secondary{{/if}}">
+                        {{#if errorMessage.designation}}
+                        <p class ="text-danger">{{errorMessage.designation}}</p>
+                        {{/if}}
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label>Salary*</label>
+                        <input type = "text" name = "salary"value=" {{data.salary}}" placeholder="Salary" value="{{data.name}}" class = "form-control {{#if errorMessage.salary}}border-danger{{else}}border-secondary{{/if}}">
+                        {{#if errorMessage.salary}}
+                        <p class ="text-danger">{{errorMessage.salary}}</p>
+                        {{/if}}
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label>City Name*</label>
+                        <input type = "text" name = "city"value="{{data.city}}"  placeholder="City Name" class = "form-control border-danger border-secondary">
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label>State Name*</label>
+                        <input type = "text" name = "state" value="{{data.state}}" placeholder="State Name" class = "form-control border-danger border-secondary">
+                    </div>
+
+                    <div class="col-12 mb-3">
+                        <button type ="submit" class ="btn btn-secondary w-100"></button>
+                    </div>
+                </div>
+            </form>
+</div>
+
+{{>footer}}
